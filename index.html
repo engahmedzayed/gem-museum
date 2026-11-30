@@ -93,6 +93,7 @@ body{
 
 .container{
     width: 100%;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
@@ -103,6 +104,7 @@ body{
     display: flex;
     flex-direction: column;
     padding: 44px 56px 56px;
+    flex: 1;
 }
 .kicker{
     margin: 0 0 12px 0;
@@ -120,12 +122,13 @@ body{
 .stage{
     display: flex;
     align-items: center;
-    height: 196px;
+    min-height: 196px;
     padding: 22px;
     margin: 0 0 18px 0;
     border: 1px solid #3A342A;
     background: #28231D;
     gap: 22px;
+    flex: 1;
 }
 .arrow{
     text-align: center;
